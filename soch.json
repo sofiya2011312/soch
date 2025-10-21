@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "login": "horseadmin",
+      "password": "stable123"
+    },
+    {
+      "login": "jockey",
+      "password": "ridefast"
+    }
+  ]
+}
